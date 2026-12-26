@@ -1,4 +1,4 @@
-# Hi, I'm Shekhar Jaypale
+# Hi, I'm Shekhar Jaipale
 
 I'm a computer science student building web applications and studying how databases behave under load. I’m especially interested in how teams can use the same records for everyday work, analytics, and AI-assisted search.
 
